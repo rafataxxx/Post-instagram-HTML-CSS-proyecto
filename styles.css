@@ -1,0 +1,93 @@
+* {
+    font-family: "Roboto", sans-serif;
+    font-size: small;
+}
+
+body {
+    margin: auto;
+    border-radius: 10px;
+    background-color: black;
+
+}
+
+.post {
+    margin: auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.post .post-header{
+   display: flex;
+   padding: 10px;
+}
+
+.post .post-header .post-header1{
+   display: flex;
+   align-items: center;
+   gap: 5px;
+   margin-right: 385px;
+}
+
+.post .post-header .post-header1 .fa-brands.fa-html5{
+    margin-left: 20px;
+    font-size: 25px;
+}
+
+.post .post-header .post-header2{
+    display: flex;
+    flex-direction: column;
+}
+
+
+ .post .post-header .post-header3 .fa-solid.fa-ellipsis-vertical.iconos-header{
+    display: flex;
+    font-size: 25px;
+    margin-top: 5px;
+ }
+
+.post .post-img {
+    width: 100%;
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.post .post-icons {
+   margin: auto;
+   margin-left: 8px;
+   margin-top: 8px;
+}
+
+.post .post-icons .fa-regular.fa-heart {
+    font-size: 25px;
+}
+.post .post-icons .fa-regular.fa-comment {
+    font-size: 25px;
+}
+.post .post-icons .fa-regular.fa-paper-plane {
+    font-size: 23px;
+}
+.post .post-icons .fa-regular.fa-bookmark {
+    font-size: 25px;
+    margin-left: 344px;
+    justify-content: right;
+}
+
+.post .post-icons .fa-solid.fa-ellipsis-vertical {
+    font-size: 30px;
+    margin-left: 417px;
+    padding-bottom: 10px;
+}
+
+.post .post-body {
+    padding: 10px;
+}
